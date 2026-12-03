@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "hugo_donation_effects",
+  "version": "${version}",
+  "name": "Hugo Donation Effects",
+  "description": "Client-side 2D screen animations for incoming payments (Modrinth & NoRisk Client compatible).",
+  "authors": [
+    "Hugo SMP community"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/hugo-donation-effects",
+    "sources": "https://github.com/hugosmp/hugo-donation-effects",
+    "issues": "https://github.com/hugosmp/hugo-donation-effects/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/hugo_donation_effects/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.hugosmp.donation.HugoDonationEffectsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.1.2 <=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "client"
+      ],
+      "update_checker": true
+    },
+    "norisk": {
+      "compatible": true,
+      "clientOnly": true
+    }
+  }
+}
